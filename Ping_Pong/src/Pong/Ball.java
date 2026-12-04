@@ -33,14 +33,16 @@ public class Ball {
         if (y >= Pong.Game.height){
             //Ponto do inimigo
             System.out.println("Ponto do inimigo!");
-            System.out.println(PlayerPoints + " X "+ EnemyPoints)
+            System.out.println(PlayerPoints + " X "+ EnemyPoints);
+            EnemyPoints++;
             new Pong.Game();
             return;
         }
         else if (y < 0){
             //Ponto do jogador
             System.out.println("Ponto do player!");
-            System.out.println(PlayerPoints + " X "+ EnemyPoints)
+            System.out.println(PlayerPoints + " X "+ EnemyPoints);
+            PlayerPoints++;
             new Pong.Game();
             return;
         }
