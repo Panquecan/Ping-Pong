@@ -6,9 +6,6 @@ import java.util.Random;
 public class Ball {
     public double x,y;
     public int WIDTH, HEIGHT;
-
-    public int PlayerPoints;
-    public int EnemyPoints;
     
     public double dx,dy, hitPos;
     public double speed = 1.3;
@@ -33,16 +30,16 @@ public class Ball {
         if (y >= Pong.Game.height){
             //Ponto do inimigo
             System.out.println("Ponto do inimigo!");
-            System.out.println(PlayerPoints + " X "+ EnemyPoints);
-            EnemyPoints++;
+            Score.EnemyPoints++;
+            System.out.println(Score.PlayerPoints + " X " + Score.EnemyPoints);
             new Pong.Game();
             return;
         }
         else if (y < 0){
             //Ponto do jogador
             System.out.println("Ponto do player!");
-            System.out.println(PlayerPoints + " X "+ EnemyPoints);
-            PlayerPoints++;
+            Score.PlayerPoints++;
+            System.out.println(Score.PlayerPoints + " X " + Score.EnemyPoints);
             new Pong.Game();
             return;
         }
